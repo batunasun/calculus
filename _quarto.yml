@@ -7,14 +7,14 @@ book:
   title: "University Calculus"
   subtitle: "Early Transcendentals (SI Units)"
   #author: "Д.Батнасан"
-  #cover-image: images/cover.jpg
+  cover-image: images/cover.jpg
   #favicon: images/must-logo.png
   sidebar:
     logo: images/must-logo.png
   chapters:
     - index.qmd
 
-    - part: "Нэг хХувьсагчийн Тоолол"
+    - part: "I хэсэг. Хувьсагчийн Тоолол"
 
     #- 01-functions-and-models.qmd
     #- 02-limits-and-continuity.qmd
