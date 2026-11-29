@@ -4,17 +4,37 @@ project:
 lang: mn
 
 book:
-  title: "Номын гарчиг"
-  subtitle: "Дэд гарчиг"
-  author: "Д.Батнасан"
-  #cover-image: images/cover.png
+  title: "University Calculus"
+  subtitle: "Early Transcendentals (SI Units)"
+  #author: "Д.Батнасан"
+  #cover-image: images/cover.jpg
   #favicon: images/must-logo.png
   sidebar:
     logo: images/must-logo.png
   chapters:
     - index.qmd
-    #- 01-introduction.qmd
-    #- appendix.qmd
+
+    - part: "Нэг хХувьсагчийн Тоолол"
+
+    #- 01-functions-and-models.qmd
+    #- 02-limits-and-continuity.qmd
+    #- 03-derivatives.qmd
+    #- 04-applications-of-derivatives.qmd
+    - 05-integration.qmd
+    #- 06-applications-of-integration.qmd
+    #- 07-transcendental-functions.qmd
+    #- 08-techniques-of-integration.qmd
+    #- 09-differential-equations.qmd
+    #- 10-parametric-and-polar.qmd
+    #- 11-infinite-sequences-and-series.qmd
+
+    #- part: "Multivariable Calculus"
+
+    #- 12-vectors-and-space.qmd
+    #- 13-vector-functions.qmd
+    #- 14-partial-derivatives.qmd
+    #- 15-multiple-integrals.qmd
+    #- 16-vector-calculus.qmd
 
 format:
   html:
